@@ -1,84 +1,95 @@
+# Lokesh Dhakar
 
-<img align="left" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;"><img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;">
-</br>
+**Founding Engineer · Full-Stack · Applied AI**
 
-<h1 align="center">Hello there 👋, I'm Lokesh Dhakar</h1>
-<h3 align="center">Software Engineer from India</h3>
-</br>
-</br>
-</br>
-<p align="center">I’m a full-stack developer who loves turning ideas into real, usable products. Most of my work sits at the intersection of clean design and scalable backend systems, but I’m equally curious about how AI can shape the future of everyday apps. I enjoy building things from scratch, solving tricky problems, and sharing what I learn along the way. Beyond code, I see myself as someone on a constant growth journey—always experimenting, reflecting, and trying to “fix everything I always wanted to do.”</p>
+I build software from the ground up, take ownership of engineering decisions, and work across the entire product lifecycle — from early architecture and backend systems to user-facing features and production infrastructure.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/iamlokeshdhakar/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://x.com/iamlokeshdhakar" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
-  </a>
-  <a href="mailto:lokeshdhakar1404@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://discord.gg/6MyudTzu" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://wa.link/61gkcq" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-  </a>
-  <a href="https://www.instagram.com/iamlokeshdhakar/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-</div>
+Currently a Founding Engineer at **Axy**, where I joined as the first engineering hire and helped rebuild an MVP into a production scientific knowledge graph platform.
 
+Over the last **2.5+ years**, I've worked in early-stage startups, building products, designing systems, improving performance, and solving problems that don't always come with a predefined solution.
 
+[Portfolio](https://lokeshdhakar.in) · [LinkedIn](https://www.linkedin.com/in/iamlokeshdhakar/) · [X](https://x.com/iamlokeshdhakar) · [Email](mailto:lokeshdhakar1404@gmail.com)
 
-</br>
+---
 
-## Github Trophy
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=iamlokeshdhakar" alt="iamlokeshdhakar" /></a> </p>
+### What I work on
 
-</br>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lokeshdhakar97&label=Profile%20views&color=0e75b6&style=flat" alt="lokeshdhakar97" /> </p>
+- **Product Engineering:** Taking features from requirements to production, with ownership across frontend, backend, and infrastructure.
+- **System Design:** Designing service boundaries, APIs, monorepos, data models, and asynchronous workflows.
+- **Distributed Systems:** Working with event-driven architectures, queues, service synchronization, and data consistency.
+- **Applied AI:** Building retrieval pipelines, hybrid search, embeddings, reranking, and LLM-powered workflows.
+- **Engineering Quality:** Improving observability, testing, performance, and maintainability in production systems.
 
-- 👨‍💻 All of my projects are available at [Portfolio](https://ilokesh.com)
+### Experience
 
-- 💬 Ask me about **Full Stack Development | MERN Stack | JavaScript | NextJS | ReactJS**
+**Founding Engineer — Axy Inc.**  
+*August 2025 – Present*
 
-- 📫 How to reach me **lokeshdhakar1404@gmail.com**
+First engineering hire. Helped rebuild the platform from an MVP into a production scientific knowledge graph system.
 
-- ⚡ Fun fact **When I'm not busy coding or working on projects, you'll often find me binge-watching my favorite series.**
-</br>
+- Co-designed the monorepo architecture, backend services, API gateway, and shared packages.
+- Built data systems supporting millions of scientific knowledge graph entities.
+- Designed researcher submission workflows with review, approval, conflict detection, and safe graph merging.
+- Moved long-running operations and cross-service synchronization to asynchronous AWS Lambda, SNS, and SQS workflows.
+- Built hybrid retrieval pipelines using dense and sparse search, Reciprocal Rank Fusion, and reranking.
+- Owned major parts of the applied AI pipeline, including embeddings, query rewriting, context selection, and retrieval evaluation.
 
-## Technologies and Tools ⚙️
+**Full-Stack Developer — AlphaBI**  
+*February 2024 – July 2025*
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" height="40" alt="Firebase"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" width="40" height="40" alt="ESLint"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="40" height="40" alt="npm"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="40" height="40" alt="Redux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" width="40" height="40" alt="Tailwind CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" width="40" height="40" alt="Socket.IO"/>
-</p>
-## GitHub Stats 📊
+Worked on an IoT monitoring platform and internal business applications.
 
-<div align="left">
-  <img src="https://gh-readme-profile.vercel.app/api?username=iamlokeshdhakar&theme=nightfox" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamlokeshdhakar&theme=react" />
-  <img src="https://streak-stats.demolab.com?user=iamlokeshdhakar&theme=react"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamlokeshdhakar&layout=compact&theme=react" height='195'/>
-</div>
+- Built 10+ production dashboard pages from Figma designs.
+- Helped migrate backend APIs from Express to Fastify, improving API performance and request handling.
+- Independently built and shipped an internal HRMS covering authentication, attendance, and employee workflows in a two-week sprint.
+- Developed a reusable NPM logging package adopted across three products.
+- Improved application reliability through unit, integration, and end-to-end testing.
 
+---
 
+### Technology
 
+**Languages**  
+TypeScript · JavaScript · Python · SQL
+
+**Frontend**  
+React · Next.js · Tailwind CSS · Zustand · TanStack Query
+
+**Backend & APIs**  
+Node.js · Fastify · Express.js · Zod
+
+**Databases & Search**  
+PostgreSQL · MongoDB · ArcadeDB · Qdrant · Redis
+
+**AI & Retrieval**  
+RAG · LLM Integration · Embeddings · Hybrid Search · Reranking · Retrieval Evaluation
+
+**Infrastructure & Tools**  
+AWS Lambda · SQS · SNS · S3 · Docker · Turborepo · GitHub Actions
+
+**Testing & Identity**  
+Jest · Vitest · Playwright · WorkOS · OpenFGA
+
+---
+
+### Selected Work
+
+A few projects I've built outside my primary work.
+
+- **[Scope Seeker](https://scopeseeker-frontend.vercel.app/)** — A job search platform connecting job seekers and employers, with job listings, application tracking, and resume management.
+- **[Easy Task](https://easy-task.onrender.com/)** — A team collaboration and project management application with Kanban boards and real-time updates.
+- **[Medianeeti](https://www.medianeeti.in/)** — A digital presence and marketing website built for a growing agency.
+- **[More projects](https://lokeshdhakar.in/)** — Explore other projects and case studies on my portfolio.
+
+---
+
+### Beyond Engineering
+
+Currently exploring applied AI and agentic systems, particularly how LLMs can work with tools, execute multi-step workflows, and interact with real-world systems reliably.
+
+I enjoy discussing product ideas, startup engineering, system architecture, and the trade-offs involved in building software with limited time and resources.
+
+---
+
+**Building something interesting?**  
+[Let's connect](mailto:lokeshdhakar1404@gmail.com).
